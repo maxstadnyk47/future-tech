@@ -2,7 +2,7 @@
 🚀 Future Tech — Multi-Page AI & Technology Portal
 
 A modern, responsive multi-page website dedicated to artificial intelligence news, podcasts, research reports, and educational resources. Built with semantic HTML5, modular SCSS, and Object-Oriented Vanilla JavaScript (ES6+).
-🔗 Live Demo (replace with your deployed URL)
+🔗 **[Live Demo](https://future-tech-alpha-eight.vercel.app)**
 
 📄 Pages Included
 
